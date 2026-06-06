@@ -1,0 +1,23 @@
+streamlit
+
+numpy
+pandas
+
+# face recogition
+scikit-learn
+dlib-bin
+# dlib-19.22.99-cp310-cp310-win_amd64.whl #if dlib-bin not instal
+
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+supabase
+bcrypt
+
+segno
+pillow
+
+
+
+librosa
+resemblyzer
